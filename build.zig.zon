@@ -1,0 +1,8 @@
+.{
+    .name = .logind,
+    .fingerprint = 0x85c052633ac9914c,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{ .libdbus = .{ .path = "../libdbus" } },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "README.md" },
+}
